@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Pixel Strike",
+  "packageName": "com.web2apk.pixelstrikecila",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "bluetooth",
+    "wake_lock"
+  ]
 }
